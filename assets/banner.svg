@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440" fill="none" role="img" aria-label="ZzchhczZ — Liquid Glass &amp; Crimson">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#100c0e"/>
+  <stop offset=".5" stop-color="#151013"/>
+  <stop offset="1" stop-color="#0a0709"/>
+</linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".075"/>
+  <stop offset="1" stop-color="#fff" stop-opacity=".025"/>
+</linearGradient>
+<linearGradient id="glassStroke" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".55"/>
+  <stop offset=".3" stop-color="#fff" stop-opacity=".10"/>
+  <stop offset="1" stop-color="#fff" stop-opacity=".22"/>
+</linearGradient>
+<linearGradient id="titleGrad" gradientUnits="userSpaceOnUse" x1="64" y1="170" x2="720" y2="270">
+  <stop offset="0" stop-color="#ff4d6d"/>
+  <stop offset=".5" stop-color="#e0233f"/>
+  <stop offset="1" stop-color="#ff8fa3"/>
+</linearGradient>
+<linearGradient id="phoneBody" x1="0" y1="0" x2="1" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".28"/>
+  <stop offset=".5" stop-color="#ff5c77" stop-opacity=".10"/>
+  <stop offset="1" stop-color="#fff" stop-opacity=".16"/>
+</linearGradient>
+<linearGradient id="phoneStroke" x1="0" y1="0" x2="0" y2="1">
+  <stop offset="0" stop-color="#fff" stop-opacity=".75"/>
+  <stop offset=".5" stop-color="#fff" stop-opacity=".12"/>
+  <stop offset="1" stop-color="#fff" stop-opacity=".38"/>
+</linearGradient>
+<radialGradient id="scr" cx=".25" cy=".15" r="1">
+  <stop offset="0" stop-color="#2b171e"/>
+  <stop offset="1" stop-color="#0f0a0d"/>
+</radialGradient>
+<filter id="blurL" x="-80%" y="-80%" width="260%" height="260%">
+  <feGaussianBlur stdDeviation="85"/>
+</filter>
+<filter id="blurM" x="-80%" y="-80%" width="260%" height="260%">
+  <feGaussianBlur stdDeviation="34"/>
+</filter>
+<filter id="drop" x="-25%" y="-25%" width="150%" height="165%">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="9" result="b"/>
+  <feOffset in="b" dx="0" dy="10" result="o"/>
+  <feFlood flood-color="#0a0607" flood-opacity=".55" result="c"/>
+  <feComposite in="c" in2="o" operator="in" result="s"/>
+  <feMerge><feMergeNode in="s"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+<clipPath id="cardClip"><rect x="0" y="0" width="1280" height="440" rx="28"/></clipPath>
+<clipPath id="scrClip"><rect x="1080" y="40" width="132" height="220" rx="24"/></clipPath>
+</defs>
+
+<rect width="1280" height="440" rx="28" fill="url(#bg)"/>
+<circle cx="1130" cy="70" r="220" fill="#e0233f" opacity=".34" filter="url(#blurL)" clip-path="url(#cardClip)"><animate attributeName="opacity" values=".34;.48;.34" dur="7s" repeatCount="indefinite"/></circle>
+<circle cx="1010" cy="410" r="180" fill="#ff7d92" opacity=".30" filter="url(#blurL)" clip-path="url(#cardClip)"><animate attributeName="opacity" values=".30;.44;.30" dur="9s" begin="1.5s" repeatCount="indefinite"/></circle>
+<circle cx="90" cy="430" r="170" fill="#ff8fa3" opacity=".16" filter="url(#blurL)"/>
+<circle cx="610" cy="-40" r="130" fill="#ff6b81" opacity=".12" filter="url(#blurL)"/>
+<rect x="16" y="16" width="1248" height="408" rx="22" fill="url(#glass)" stroke="url(#glassStroke)" stroke-width="1.4"/>
+<rect x="60" y="17.5" width="520" height="1.4" rx=".7" fill="#fff" opacity=".35"/>
+
+<rect x="64" y="68" width="286" height="46" rx="23" fill="#fff" fill-opacity=".05" stroke="#fff" stroke-opacity=".14"/>
+<circle cx="92" cy="91" r="5.5" fill="#ff3355"/>
+<circle cx="111" cy="91" r="5.5" fill="#ffcf9e"/>
+<circle cx="130" cy="91" r="5.5" fill="#ffb3c1"/>
+<text x="152" y="99" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="24" fill="#bba9ad">uwu@arch ~ %</text>
+
+<g filter="url(#drop)">
+<text x="62" y="266" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="140" font-weight="800" letter-spacing="-2" fill="url(#titleGrad)">ZzchhczZ</text>
+</g>
+<text x="66" y="356" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="66" font-weight="800" letter-spacing="-.6" fill="#f5eef0">Liquid Glass <tspan fill="#ff8fa3">&amp; Crimson</tspan></text>
+
+<g transform="translate(0,70) rotate(7 1146 150)" filter="url(#drop)" clip-path="url(#cardClip)">
+<rect x="1072" y="32" width="148" height="236" rx="32" fill="url(#phoneBody)" stroke="url(#phoneStroke)" stroke-width="1.6"/>
+<rect x="1080" y="40" width="132" height="220" rx="24" fill="url(#scr)"/>
+<g>
+<circle cx="1108" cy="96" r="46" fill="#e0233f" opacity="0.85" filter="url(#blurM)" clip-path="url(#scrClip)"><animate attributeName="opacity" values="0.85;0.65;0.85" dur="8s" repeatCount="indefinite"/></circle>
+<circle cx="1182" cy="176" r="42" fill="#ff8fa3" opacity="0.8" filter="url(#blurM)" clip-path="url(#scrClip)"><animate attributeName="opacity" values="0.8;0.6;0.8" dur="10s" begin="2s" repeatCount="indefinite"/></circle>
+<circle cx="1104" cy="232" r="40" fill="#ff6b81" opacity="0.75" filter="url(#blurM)"/>
+<rect x="1094" y="96" width="104" height="104" rx="20" fill="#ffffff" opacity="0.10" stroke="#ffffff" stroke-opacity="0.28" stroke-width="1"/>
+<path d="M1125.84 125.54 1130.74 112.38H1132.56L1127.66 125.54Z M1139.1260000000002 125.54 1134.24 112.38H1136.0600000000002L1140.9460000000001 125.54Z M1142.64 125.932V124.35H1149.3600000000001V125.932Z M1151.0400000000002 125.54 1155.9400000000003 112.38H1157.7600000000002L1152.8600000000004 125.54Z M1164.3260000000005 125.54 1159.4400000000003 112.38H1161.2600000000004L1166.1460000000004 125.54Z" fill="#f9e9e9"/>
+<path d="M1123.3899999999999 144.68Q1121.262 144.19 1120.1 142.755Q1118.9379999999999 141.32 1118.9379999999999 139.206V136.7Q1118.9379999999999 134.6 1120.1 133.172Q1121.262 131.744 1123.3899999999999 131.24V132.976Q1122.144 133.27 1121.423 134.27100000000002Q1120.702 135.272 1120.702 136.7V139.206Q1120.702 140.634 1121.423 141.635Q1122.144 142.636 1123.3899999999999 142.93Z M1134.352 138.24 1136.7740000000001 132.78H1138.4540000000002L1140.8480000000002 138.24H1139.21L1137.922 135.02Q1137.8100000000002 134.726 1137.7330000000002 134.453Q1137.6560000000002 134.18 1137.6280000000002 134.04Q1137.586 134.18 1137.502 134.453Q1137.4180000000001 134.726 1137.306 135.02L1135.976 138.24Z M1146.0000000000002 143.14Q1145.4120000000003 143.14 1145.0550000000003 142.783Q1144.698 142.426 1144.698 141.852Q1144.698 141.278 1145.0550000000003 140.914Q1145.4120000000003 140.55 1146.0000000000002 140.55Q1146.5880000000002 140.55 1146.9450000000002 140.914Q1147.3020000000001 141.278 1147.3020000000001 141.852Q1147.3020000000001 142.426 1146.9450000000002 142.783Q1146.5880000000002 143.14 1146.0000000000002 143.14Z M1151.1520000000003 138.24 1153.5740000000003 132.78H1155.2540000000004L1157.6480000000004 138.24H1156.0100000000002L1154.7220000000002 135.02Q1154.6100000000004 134.726 1154.5330000000004 134.453Q1154.4560000000004 134.18 1154.4280000000003 134.04Q1154.3860000000002 134.18 1154.3020000000001 134.453Q1154.2180000000003 134.726 1154.1060000000002 135.02L1152.7760000000003 138.24Z M1168.6100000000004 144.68V142.93Q1169.8560000000004 142.636 1170.5770000000005 141.635Q1171.2980000000005 140.634 1171.2980000000005 139.206V136.7Q1171.2980000000005 135.272 1170.5770000000005 134.27100000000002Q1169.8560000000004 133.27 1168.6100000000004 132.976V131.24Q1170.7380000000005 131.744 1171.9000000000005 133.172Q1173.0620000000004 134.6 1173.0620000000004 136.7V139.206Q1173.0620000000004 141.32 1171.9000000000005 142.755Q1170.7380000000005 144.19 1168.6100000000004 144.68Z" fill="#f9e9e9"/>
+<path d="M1126.064 161.216V159.606L1130.124 157.73Q1130.404 157.604 1130.6770000000001 157.52Q1130.95 157.436 1131.104 157.394Q1130.95 157.36599999999999 1130.67 157.28199999999998Q1130.39 157.198 1130.124 157.086L1126.064 155.196V153.558L1132.336 156.512V158.262Z M1140.19 163.68Q1138.0620000000001 163.19 1136.9 161.755Q1135.738 160.32 1135.738 158.206V155.7Q1135.738 153.6 1136.9 152.172Q1138.0620000000001 150.744 1140.19 150.24V151.976Q1138.9440000000002 152.27 1138.2230000000002 153.27100000000002Q1137.5020000000002 154.272 1137.5020000000002 155.7V158.206Q1137.5020000000002 159.634 1138.2230000000002 160.635Q1138.9440000000002 161.636 1140.19 161.93Z M1144.8940000000002 162.0 1142.304 154.3H1144.1380000000001L1145.622 158.976Q1145.7620000000002 159.396 1145.8670000000002 159.82299999999998Q1145.9720000000002 160.25 1146.0140000000001 160.558Q1146.0700000000002 160.25 1146.161 159.82299999999998Q1146.2520000000002 159.396 1146.3780000000002 158.99L1147.8480000000002 154.3H1149.6960000000001L1147.1200000000001 162.0Z M1151.8100000000002 163.68V161.93Q1153.0560000000003 161.636 1153.7770000000003 160.635Q1154.4980000000003 159.634 1154.4980000000003 158.206V155.7Q1154.4980000000003 154.272 1153.7770000000003 153.27100000000002Q1153.0560000000003 152.27 1151.8100000000002 151.976V150.24Q1153.9380000000003 150.744 1155.1000000000004 152.172Q1156.2620000000002 153.6 1156.2620000000002 155.7V158.206Q1156.2620000000002 160.32 1155.1000000000004 161.755Q1153.9380000000003 163.19 1151.8100000000002 163.68Z M1165.9360000000004 161.216 1159.6640000000004 158.262V156.512L1165.9360000000004 153.558V155.168L1161.8760000000004 157.044Q1161.5960000000005 157.17 1161.3230000000003 157.261Q1161.0500000000004 157.352 1160.8960000000004 157.38Q1161.0500000000004 157.408 1161.3300000000004 157.492Q1161.6100000000004 157.576 1161.8760000000004 157.702L1165.9360000000004 159.578Z" fill="#f9e9e9"/>
+<path d="M1123.3899999999999 182.68Q1121.262 182.19 1120.1 180.755Q1118.9379999999999 179.32 1118.9379999999999 177.206V174.7Q1118.9379999999999 172.6 1120.1 171.172Q1121.262 169.744 1123.3899999999999 169.24V170.976Q1122.144 171.27 1121.423 172.27100000000002Q1120.702 173.272 1120.702 174.7V177.206Q1120.702 178.634 1121.423 179.635Q1122.144 180.636 1123.3899999999999 180.93Z M1125.84 182.932V181.35H1132.56V182.932Z M1135.01 182.68V180.93Q1136.256 180.636 1136.977 179.635Q1137.698 178.634 1137.698 177.206V174.7Q1137.698 173.272 1136.977 172.27100000000002Q1136.256 171.27 1135.01 170.976V169.24Q1137.1380000000001 169.744 1138.3000000000002 171.172Q1139.462 172.6 1139.462 174.7V177.206Q1139.462 179.32 1138.3000000000002 180.755Q1137.1380000000001 182.19 1135.01 182.68Z M1156.9900000000002 182.68Q1154.8620000000003 182.19 1153.7000000000003 180.755Q1152.5380000000002 179.32 1152.5380000000002 177.206V174.7Q1152.5380000000002 172.6 1153.7000000000003 171.172Q1154.8620000000003 169.744 1156.9900000000002 169.24V170.976Q1155.7440000000004 171.27 1155.0230000000004 172.27100000000002Q1154.3020000000004 173.272 1154.3020000000004 174.7V177.206Q1154.3020000000004 178.634 1155.0230000000004 179.635Q1155.7440000000004 180.636 1156.9900000000002 180.93Z M1159.4400000000003 182.932V181.35H1166.1600000000003V182.932Z M1168.6100000000004 182.68V180.93Q1169.8560000000004 180.636 1170.5770000000005 179.635Q1171.2980000000005 178.634 1171.2980000000005 177.206V174.7Q1171.2980000000005 173.272 1170.5770000000005 172.27100000000002Q1169.8560000000004 171.27 1168.6100000000004 170.976V169.24Q1170.7380000000005 169.744 1171.9000000000005 171.172Q1173.0620000000004 172.6 1173.0620000000004 174.7V177.206Q1173.0620000000004 179.32 1171.9000000000005 180.755Q1170.7380000000005 182.19 1168.6100000000004 182.68Z" fill="#f9e9e9"/>
+</g>
+<rect x="1130" y="47" width="32" height="8" rx="4" fill="#0a0709" opacity="0.85"/>
+</g>
+
+<g transform="rotate(-5 948 305)" filter="url(#drop)" clip-path="url(#cardClip)">
+<rect x="804" y="242" width="288" height="126" rx="22" fill="#140c0f" fill-opacity=".72" stroke="url(#glassStroke)" stroke-width="1.3"/>
+<rect x="804" y="242" width="288" height="126" rx="22" fill="url(#glass)"/>
+<circle cx="832" cy="268" r="5" fill="#ff3355" opacity=".9"/>
+<circle cx="850" cy="268" r="5" fill="#ffcf9e" opacity=".9"/>
+<circle cx="868" cy="268" r="5" fill="#ffb3c1" opacity=".9"/>
+<text x="832" y="311" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="20"><tspan fill="#ffb3c1">$</tspan><tspan fill="#f5eef0"> arch-uwu </tspan><tspan fill="#8a757c">--status</tspan></text>
+<text x="832" y="347" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="20"><tspan fill="#e0233f">&gt;</tspan><tspan fill="#bba9ad"> femboyness: </tspan><tspan fill="#ff6b4a">99%</tspan></text>
+</g>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="178" viewBox="0 0 440 178" fill="none" role="img" aria-label="All repositories">
+<defs>
+<linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151013" stop-opacity=".9"/><stop offset="1" stop-color="#100c0e" stop-opacity=".9"/></linearGradient>
+<clipPath id="b"><rect width="440" height="178" rx="22"/></clipPath>
+<filter id="d" width="260%" height="260%" x="-80%" y="-80%"><feGaussianBlur stdDeviation="40"/></filter>
+</defs>
+<path fill="url(#a)" d="M0 0h440v178H0z"/>
+<circle cx="220" cy="120" r="120" fill="#ff4d6d" clip-path="url(#b)" filter="url(#d)" opacity=".14"/>
+<rect width="438" height="176" x="1" y="1" stroke="#ff4d6d" stroke-dasharray="7 7" stroke-opacity=".45" stroke-width="1.4" rx="21"/>
+<circle cx="220" cy="58" r="25" fill="#ff4d6d" fill-opacity=".14" stroke="#ff4d6d" stroke-opacity=".55" stroke-width="1.2"/>
+<path stroke="#ff4d6d" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.6" d="M210 58h20m-7-8 8 8-8 8"/>
+<text x="220" y="120" text-anchor="middle" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="29" font-weight="800" fill="#f5eef0">All repositories</text>
+<text x="220" y="148" text-anchor="middle" font-family="ui-monospace, 'JetBrains Mono', 'SF Mono', Consolas, monospace" font-size="13.5" fill="#8a757c">github.com/baouleerqewrtyew123-cloud</text>
+</svg>
