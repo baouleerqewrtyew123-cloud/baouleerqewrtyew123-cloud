@@ -11,7 +11,7 @@ from pathlib import Path
 
 API = "https://api.github.com"
 TOKEN = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
-USER = os.environ.get("GH_USER", "baouleerqewrtyew123-cloud")
+USER = os.environ.get("GH_USER", "zzchhczz")
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "assets" / "stats.svg"          # kept for backwards compatibility (ru)
 OUTS = {lang: ROOT / "assets" / f"stats-{lang}.svg" for lang in ("en", "ru")}

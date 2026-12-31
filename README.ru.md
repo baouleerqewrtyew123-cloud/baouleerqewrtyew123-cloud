@@ -27,7 +27,7 @@ uwu-инструмент для **Arch Linux**.
 - 📱 **Android** — Kotlin, Jetpack Compose, Material 3. Один модуль, минимум зависимостей, ноль лишних библиотек.
 - 🧊 **Liquid Glass** — полупрозрачные панели, блюр, мягкие градиенты и палитра Catppuccin Mocha.
 - 🔒 **Local-first** — без аккаунтов, рекламы и телеметрии; синхронизация только на *ваш* FTP/FTPS/SFTP и с шифрованием.
-- 🐧 **Arch Linux / Hyprland** — перекрашиваю десктоп в Catppuccin Mocha Lavender, см. [`Arch-Uwu`](https://github.com/baouleerqewrtyew123-cloud/Arch-Uwu).
+- 🐧 **Arch Linux / Hyprland** — перекрашиваю десктоп в Catppuccin Mocha Lavender, см. [`Arch-Uwu`](https://github.com/zzchhczz/Arch-Uwu).
 - 🐾 **uwu** — да, в коде тоже есть шутки. Все отключаются флагом `-no-humor`.
 
 <div align="center">
@@ -62,34 +62,34 @@ uwu-инструмент для **Arch Linux**.
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/baouleerqewrtyew123-cloud/Arch-Uwu"><img src="assets/cards/Arch-Uwu-ru.svg" width="100%" alt="Arch-Uwu"></a>
+<a href="https://github.com/zzchhczz/Arch-Uwu"><img src="assets/cards/Arch-Uwu-ru.svg" width="100%" alt="Arch-Uwu"></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/baouleerqewrtyew123-cloud/GlassNotes"><img src="assets/cards/glassnotes-ru.svg" width="100%" alt="Glass Notes"></a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/baouleerqewrtyew123-cloud/GlassTavern"><img src="assets/cards/glasstavern-ru.svg" width="100%" alt="GlassTavern"></a>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/baouleerqewrtyew123-cloud/MoodLog"><img src="assets/cards/moodlog-ru.svg" width="100%" alt="MoodLog"></a>
+<a href="https://github.com/zzchhczz/GlassNotes"><img src="assets/cards/glassnotes-ru.svg" width="100%" alt="Glass Notes"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/baouleerqewrtyew123-cloud/ZKeys"><img src="assets/cards/zkeys-ru.svg" width="100%" alt="ZKeys"></a>
+<a href="https://github.com/zzchhczz/GlassTavern"><img src="assets/cards/glasstavern-ru.svg" width="100%" alt="GlassTavern"></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/baouleerqewrtyew123-cloud/LessonGlassWidget"><img src="assets/cards/lessonglasswidget-ru.svg" width="100%" alt="Lesson Glass Widget"></a>
+<a href="https://github.com/zzchhczz/MoodLog"><img src="assets/cards/moodlog-ru.svg" width="100%" alt="MoodLog"></a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/baouleerqewrtyew123-cloud/GlassAlarm"><img src="assets/cards/glassalarm-ru.svg" width="100%" alt="GlassAlarm"></a>
+<a href="https://github.com/zzchhczz/ZKeys"><img src="assets/cards/zkeys-ru.svg" width="100%" alt="ZKeys"></a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/baouleerqewrtyew123-cloud?tab=repositories"><img src="assets/cards/all-repos-ru.svg" width="100%" alt="Все репозитории"></a>
+<a href="https://github.com/zzchhczz/LessonGlassWidget"><img src="assets/cards/lessonglasswidget-ru.svg" width="100%" alt="Lesson Glass Widget"></a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/zzchhczz/GlassAlarm"><img src="assets/cards/glassalarm-ru.svg" width="100%" alt="GlassAlarm"></a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/zzchhczz?tab=repositories"><img src="assets/cards/all-repos-ru.svg" width="100%" alt="Все репозитории"></a>
 </td>
 </tr>
 </table>
